@@ -1736,8 +1736,8 @@ dependencies = [
  "oxsearch-rig",
  "oxsearch-search",
  "oxsearch-transport-reqwest",
- "oxtel-otlp",
- "oxtel-sdk",
+ "oxtel-otlp 0.4.2",
+ "oxtel-sdk 0.3.1",
  "rig-core",
  "serde",
  "serde_json",
@@ -2112,9 +2112,9 @@ checksum = "138346a8ba39c08bcba33b01e6122f9ffcb0083565673a7cb5f44454707b31bd"
 dependencies = [
  "metrics",
  "oxtel-config",
- "oxtel-otlp",
+ "oxtel-otlp 0.3.1",
  "oxtel-prometheus",
- "oxtel-sdk",
+ "oxtel-sdk 0.3.1",
  "oxtel-sql",
  "tracing",
  "tracing-core",
@@ -2139,7 +2139,20 @@ checksum = "7f41addbc5ba2fe58c972368d8d5b69242e668d8fbee6801d203d4dcee09154e"
 dependencies = [
  "fastrand",
  "flate2",
- "oxtel-sdk",
+ "oxtel-sdk 0.3.1",
+ "prost",
+ "ureq",
+]
+
+[[package]]
+name = "oxtel-otlp"
+version = "0.4.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "566b5133af0374b78921191a4231d04336f3a746d6003b208d92adfc5ad12d2e"
+dependencies = [
+ "fastrand",
+ "flate2",
+ "oxtel-sdk 0.4.2",
  "prost",
  "ureq",
 ]
@@ -2150,7 +2163,7 @@ version = "0.3.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e4cc07159a3f47fef7fc15fc82e73ca5eb01445f9fa18d9748e89d196d58320b"
 dependencies = [
- "oxtel-sdk",
+ "oxtel-sdk 0.3.1",
 ]
 
 [[package]]
@@ -2158,6 +2171,20 @@ name = "oxtel-sdk"
 version = "0.3.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "fe8cfc54dfbb5fac2fe5f4b7716292c3e4637575ca4ffc072f606c08f03faec2"
+dependencies = [
+ "fastrand",
+ "metrics",
+ "smallvec",
+ "tracing",
+ "tracing-core",
+ "tracing-subscriber",
+]
+
+[[package]]
+name = "oxtel-sdk"
+version = "0.4.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "cf5c331673cf4f58ef2522377daac5f37cd7be8b35bd55402119bbc7f6b1892c"
 dependencies = [
  "fastrand",
  "metrics",
